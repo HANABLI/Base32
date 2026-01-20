@@ -102,6 +102,6 @@ namespace Base32
     }
 
     std::string Decode(const std::string& data) {
-        return Decode(vector<uint8_t>(data.begin(), data.end()));
+        return Decode(std::vector<uint8_t>(data.begin(), data.end()));
     }
 }  // namespace Base32

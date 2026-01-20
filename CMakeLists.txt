@@ -9,7 +9,7 @@ set(Headers
 )
 
 set(Sources
-    include/Base32.cpp
+    src/Base32.cpp
 )
 
 add_library(${this} STATIC ${Headers} ${Sources})
